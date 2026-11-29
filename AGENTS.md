@@ -14,7 +14,7 @@
 - `routes/customers.js`: `GET /customers`, `POST /customers/:id/settle`
 - `routes/reports.js`: dashboard, GST reconciliation, pricing preview, admin export
 - `lib/store.js`: read, write and audit log for `data/db.json`
-- `lib/inventory.js`: find, sellable stock, check, reserve (deducts `stock`), release
+- `lib/inventory.js`: find, sellable stock, check, reserve (deducts `stock`), restock (adds back to `stock`, used by cancel), release (lowers `reserved`, currently unused)
 - `lib/orders.js`: add, get, cancel, list
 - `lib/pricing.js`: subtotal and totals with coupon and per-line GST
 - `lib/coupons.js`: coupon validation and discount calculation

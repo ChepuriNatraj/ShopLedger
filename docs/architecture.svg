@@ -45,7 +45,7 @@
 <text x="727" y="138" font-size="12" fill="#2C3345">read · write · appendAudit</text>
 <rect x="715" y="152" width="240" height="42" rx="7" fill="#FFE3A0" stroke="#C77700" stroke-width="2.5"/>
 <text x="727" y="169" font-size="14" font-weight="bold" fill="#1B1F2A">lib/inventory.js</text>
-<text x="727" y="186" font-size="12" fill="#2C3345">check · reserve · release</text>
+<text x="727" y="186" font-size="12" fill="#2C3345">check · reserve · restock · release</text>
 <rect x="715" y="200" width="240" height="42" rx="7" fill="#E8EEF7" stroke="#6B7FA3" stroke-width="1.5"/>
 <text x="727" y="217" font-size="14" font-weight="bold" fill="#1B1F2A">lib/pricing.js</text>
 <text x="727" y="234" font-size="12" fill="#2C3345">subtotal · computeTotals</text>
@@ -132,5 +132,5 @@
 <text x="800" y="700" font-size="12" fill="#2C3345" xml:space="preserve">8. orders.add builds and stores the order record</text>
 <text x="800" y="726" font-size="12" fill="#2C3345" xml:space="preserve">9. store.appendAudit and store.write save db.json,</text>
 <text x="800" y="743" font-size="12" fill="#2C3345" xml:space="preserve">    then the route replies 201 with the order</text>
-<text x="20" y="800" font-size="12" fill="#2C3345">Cancel path (ticket): routes/orders.js POST /orders/:id/cancel calls orders.cancel, which calls inventory.release and ledger.reverseOrderDebit.</text>
+<text x="20" y="800" font-size="12" fill="#2C3345">Cancel path (ticket): routes/orders.js POST /orders/:id/cancel calls orders.cancel, which calls inventory.restock and ledger.reverseOrderDebit.</text>
 </svg>
