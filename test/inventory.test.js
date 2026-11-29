@@ -173,3 +173,10 @@ test('the last sellable unit can be sold and then cancelled back into stock', fu
   assert.strictEqual(inventory.getSellableStock(db.products[0]), 1);
   assert.deepStrictEqual(inventory.check(db.products, items), { ok: true });
 });
+
+test('check counts repeated lines of the same product together', function () {
+  var products = [ghee(3, 0)];
+  assert.deepStrictEqual(inventory.check(products, [{ id: 6, qty: 1 }, { id: 6, qty: 2 }]), { ok: true });
+  assert.strictEqual(inventory.check(products, [{ id: 6, qty: 2 }, { id: 6, qty: 2 }]).ok, false);
+  assert.strictEqual(inventory.check([ghee(1, 0)], [{ id: 6, qty: 1 }, { id: 6, qty: 1 }]).ok, false);
+});
